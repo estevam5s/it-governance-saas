@@ -2,6 +2,7 @@ import './globals.css';
 import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
 
+import ChatwootLoader from "./ChatwootLoader";
 const inter = Inter({
   subsets: ['latin'],
   weight: ['300', '400', '500', '600', '700'],
@@ -103,6 +104,7 @@ export default function RootLayout({
       <body className={`${inter.className} bg-black text-white antialiased`}>
         <div className="noise" aria-hidden="true" />
         {children}
+              <ChatwootLoader />
       </body>
     </html>
   );
